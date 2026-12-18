@@ -63,7 +63,10 @@ from src.external_adaptation import (  # noqa: E402
 app = FastAPI(title="Motor Fault Detection API", version="1.0.0")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=[
+    "http://localhost:3000",
+    "https://motor-fault-detection.vercel.app",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
