@@ -1,0 +1,49 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Backups
+frontend_backup/
+auth_code_backup_before_changes/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Local databases and runtime files
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+logs/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Additional backup folders
+backend/data/app_backup_before_auth/
+
+# Runtime application data (keep folder structure)
+backend/data/app/api_state.json
+backend/data/app/history.csv
+backend/data/app/motors.json
+
+# Backup source files
+backend/backend/*_before_*.py
+backend/update_frontend_auth.py
+backend/update_http_auth.py
+frontend/src/*.bak
+
